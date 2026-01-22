@@ -1,0 +1,16 @@
+Principais Bibliotecas utilizadas:
+
+- pandas ( https://pandas.pydata.org/ ) - Para manipulação e análise de dados.
+- numpy ( https://numpy.org/ ) - Para computação científica e operações matemáticas.
+- matplotlib ( https://matplotlib.org/ ) - Para criação de visualizações estáticas, animadas e interativas em Python.
+- seaborn ( https://seaborn.pydata.org/ ) - Para visualização de dados estatísticos.
+- sklearn ( https://scikit-learn.org/ ) - Para aprendizado de máquina e modelagem preditiva.
+- joblib ( https://joblib.readthedocs.io/ ) - Para serialização de objetos Python.
+- fastapi (https://fastapi.tiangolo.com) - para criação da api onde é utilizado o ML
+- uvicorn (https://uvicorn.dev) - para serviços de servidor
+- pydantic (https://docs.pydantic.dev) - para padronização e segurança dos dados do banco de dados
+- ipykernel (https://pypi.org/project/ipykernel) - para funcionamento adequado do jupyter
+- jupyter (https://pypi.org/project/jupyter) - para rodar código python de analise e treinamento de ML de forma mais dinâmica e visualmente agradavel
+
+  para instalar as dependências do projeto
+  escreva no teminal: pip install -r requirements.txt
