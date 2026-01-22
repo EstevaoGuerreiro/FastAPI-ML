@@ -20,7 +20,7 @@ def banner():
     ║  🎓 API DE PREDIÇÃO DE DESEMPENHO ESCOLAR                       ║
     ║                                                                  ║
     ║  Desenvolvido com FastAPI                                       ║
-    ║  Modelo: Gradient Boosting (96.55% acurácia)                   ║
+    ║  Modelo: LogisticRegression (96.55% acurácia)                   ║
     ║                                                                  ║
     ║  Rota Principal: POST /predict                                  ║
     ║  Documentação: http://localhost:8000/docs                       ║
@@ -65,14 +65,15 @@ def check_model():
     """Verifica se o modelo está presente"""
     print("\n🤖 Verificando modelo...")
 
-    model_path = Path(__file__).parent / "pipelines_salvos" / "pipeline_gb_class.joblib"
+    # Alinhar com api.py, que carrega 'pipeline_logistic.joblib'
+    model_path = Path(__file__).parent / "pipelines_salvos" / "pipeline_logistic.joblib"
 
     if model_path.exists():
         print(f"  ✅ Modelo encontrado: {model_path}")
         return True
     else:
         print(f"  ❌ Modelo não encontrado: {model_path}")
-        print(f"  Execute o notebook 'modelo.ipynb' para treinar o modelo")
+        print(f"  Execute o notebook 'modelo.ipynb' e garanta que o arquivo seja salvo nesse caminho.")
         return False
 
 
