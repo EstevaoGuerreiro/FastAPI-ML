@@ -19,7 +19,10 @@ class LabelEncoderTransformer(BaseEstimator, TransformerMixin):
         self.all_columns = None
 
     def fit(self, X, y=None):
-        """Treina os encoders"""
+        """Treina os encoders
+
+        OBS: caso esteja em array numpy e receba as colunas em ordem bagunçada, vão ficar nomeadas de forma bagunçada.
+        """
         # Se receber array, converte para DataFrame
         if isinstance(X, np.ndarray):
             self.all_columns = self.categorical_cols + self.numeric_cols
@@ -70,16 +73,10 @@ class SmartLabelEncoderTransformer(BaseEstimator, TransformerMixin):
         self.label_encoders = label_encoders or {}
         self.categorical_cols = categorical_cols or []
         self.numeric_cols = numeric_cols or []
-        self.all_columns = (
-            categorical_cols + numeric_cols
-            if categorical_cols and numeric_cols
-            else None
-        )
+        self.all_columns = self.categorical_cols + self.numeric_cols
 
     def fit(self, X, y=None):
         """Não precisa treinar"""
-        if isinstance(X, np.ndarray) and self.all_columns is None:
-            self.all_columns = self.categorical_cols + self.numeric_cols
         return self
 
     def transform(self, X):
