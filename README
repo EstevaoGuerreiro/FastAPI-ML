@@ -12,5 +12,12 @@ Principais Bibliotecas utilizadas:
 - ipykernel (https://pypi.org/project/ipykernel) - para funcionamento adequado do jupyter
 - jupyter (https://pypi.org/project/jupyter) - para rodar código python de analise e treinamento de ML de forma mais dinâmica e visualmente agradavel
 
+Baixe todos os arquivos do projeto.
+
+Depois:  
   para instalar as dependências do projeto
   escreva no teminal: pip install -r requirements.txt
+
+Por fim: 
+  para rodar o projeto
+  escreva no terminal: python run_api.py
