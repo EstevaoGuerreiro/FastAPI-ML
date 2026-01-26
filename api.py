@@ -23,7 +23,7 @@ app = FastAPI(
 )
 
 # Caminho para o modelo salvo
-MODEL_PATH = Path(__file__).parent / "pipelines_salvos" / "pipeline_logistic.joblib"
+MODEL_PATH = Path(__file__).parent / "pipelines_salvos" / "pipeline_gb_class.joblib"
 
 # Carregar modelo
 try:

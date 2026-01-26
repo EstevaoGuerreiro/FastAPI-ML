@@ -20,7 +20,7 @@ def banner():
     ║  🎓 API DE PREDIÇÃO DE DESEMPENHO ESCOLAR                       ║
     ║                                                                  ║
     ║  Desenvolvido com FastAPI                                       ║
-    ║  Modelo: LogisticRegression (96.55% acurácia)                   ║
+    ║  Modelo: LogisticRegression (72.22% acurácia)                   ║
     ║                                                                  ║
     ║  Rota Principal: POST /predict                                  ║
     ║  Documentação: http://localhost:8000/docs                       ║
@@ -73,7 +73,9 @@ def check_model():
         return True
     else:
         print(f"  ❌ Modelo não encontrado: {model_path}")
-        print(f"  Execute o notebook 'modelo.ipynb' e garanta que o arquivo seja salvo nesse caminho.")
+        print(
+            f"  Execute o notebook 'modelo.ipynb' e garanta que o arquivo seja salvo nesse caminho."
+        )
         return False
 
 
@@ -115,9 +117,6 @@ def main():
            "lunch": "standard",
            "test_preparation_course": "completed"
          }'
-    
-    3. Ou teste com Python:
-       python test_api_simples.py (em outro terminal)
     
     ═════════════════════════════════════════════════════════════════════
     
